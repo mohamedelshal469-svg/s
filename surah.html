@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+
+<title>السور</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1 style="text-align:center;margin:20px">
+📖 السور
+</h1>
+
+<div id="surahs" class="grid">
+</div>
+
+<script>
+
+const surahs=[
+
+"الفاتحة",
+"البقرة",
+"آل عمران",
+"النساء",
+"المائدة",
+"الأنعام",
+"الأعراف",
+"الأنفال",
+"التوبة",
+"يونس"
+
+];
+
+const container=
+document.getElementById("surahs");
+
+surahs.forEach(surah=>{
+
+container.innerHTML +=`
+
+<div class="card">
+
+<h3>${surah}</h3>
+
+</div>
+
+`;
+
+});
+
+</script>
+
+</body>
+
+</html>
+const container = document.getElementById("surahs");
+
+for(let i = 1; i <= 114; i++){
+
+let num = String(i).padStart(3,'0');
+
+container.innerHTML += `
+<div class="card">
+<img src="images/surahs/${num}.jpg" width="200">
+</div>
+`;
+
+}
